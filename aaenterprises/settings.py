@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-_9j#y)_b^huf%xt%k#r4^^y&jeabr!896wperp)0tps_9r=o0=
 
 DEBUG = True
 
-ALLOWED_HOSTS = ['aa-enterprises.onrender.com', '127.0.0.1', 'localhost']
+ALLOWED_HOSTS = ['aa-enterprises.onrender.com', '127.0.0.1', 'localhost', 'aaenterprise-production.up.railway.app']
 
 LOGIN_URL = '/login/'  
 LOGIN_REDIRECT_URL = '/'
