@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-_9j#y)_b^huf%xt%k#r4^^y&jeabr!896wperp)0tps_9r=o0=
 
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['aa-enterprises.onrender.com']
 
 LOGIN_URL = '/login/'  
 LOGIN_REDIRECT_URL = '/'
