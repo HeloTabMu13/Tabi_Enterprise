@@ -29,9 +29,15 @@ Ensures fast loading times and high search engine visibility.
 Manage site content, products, and analytics through an easy-to-use admin interface.
 
 🏗️ Tech Stack
+
 Category	Technologies Used
-Frontend	HTML5, CSS3, JavaScript, Tailwind / Bootstrap
-Backend (optional)	Python (Django) / Java (Spring Boot) / Node.js
-Database	MySQL / SQLite / PostgreSQL
+
+Frontend	HTML, CSS, JavaScript, Tailwind
+
+Backend	Python (Django)
+
+Database	SQLite
+
 Version Control	Git & GitHub
-Deployment	Railway / Render / Vercel / Netlify (as applicable)
+
+Deployment	Railway / Render
